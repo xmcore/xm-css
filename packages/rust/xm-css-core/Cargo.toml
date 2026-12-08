@@ -1,0 +1,13 @@
+[package]
+name = "xm-css-core"
+version = "0.1.0"
+edition = "2021"
+description = "星码行空 AI 原生 CSS 编译器内核（AST 提取、低熵令牌编译、防呆诊断，零外部依赖）"
+
+[lib]
+name = "xm_css_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "xm-css"
+path = "src/main.rs"

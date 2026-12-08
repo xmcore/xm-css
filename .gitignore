@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-npm/
+target/
+.env*
+*.map
+.DS_Store

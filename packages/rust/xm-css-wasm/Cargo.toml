@@ -1,0 +1,11 @@
+[package]
+name = "xm-css-wasm"
+version = "0.1.0"
+edition = "2021"
+description = "星码行空 AI 原生 CSS 编译器零依赖 WASM 内核（纯 C-ABI，跨平台 Node 与浏览器直跑）"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+xm-css-core = { path = "../xm-css-core" }

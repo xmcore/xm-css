@@ -1,0 +1,17 @@
+# @xmcore/css
+
+> AI-Native, Low-Entropy CSS Compiler powered by Rust + WASM + MCP.
+
+## Entrypoints
+- `@xmcore/css`: Core APIs (`analyzeCss`, `compileCss`, `getTokensCatalog`, `resolveXmCssBinary`).
+- `@xmcore/css/vite`: Vite plugin (`xmCssPlugin`) emitting `virtual:xm.css` with HMR.
+- `@xmcore/css/mcp` (CLI `xm-css-mcp`): Stdio JSON-RPC 2.0 MCP server exposing `css_validate`, `css_tokens`, and `css_compile_preview`.
+
+## MCP Tools
+1. `css_validate({ code })`: Validates TSX/JSX/HTML class names against low-entropy design tokens and returns exact line/col diagnostics and fixes.
+2. `css_tokens({ category? })`: Lists controlled tokens (`layout`, `spacing`, `color`, `border`, `typography`, `effect`).
+3. `css_compile_preview({ code })`: Compiles source into deterministic CSS and returns `extractedCount`.
+
+## Usage Rules
+- Prefer orthogonal design tokens over arbitrary magic values.
+- Use `css_validate` or `analyzeCss(source)` before committing generated UI code.
